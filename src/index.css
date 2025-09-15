@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Education Portal Design System */
+
+@layer base {
+  :root {
+    --background: 220 55% 92%;
+    --foreground: 220 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    --primary: 208 85% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 208 25% 88%;
+    --secondary-foreground: 220 20% 15%;
+
+    --muted: 208 25% 88%;
+    --muted-foreground: 220 15% 45%;
+
+    --accent: 208 45% 85%;
+    --accent-foreground: 220 20% 15%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 93% 47%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 208 25% 85%;
+    --input: 208 25% 85%;
+    --ring: 208 85% 35%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(208, 85%, 35%), hsl(208, 75%, 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220, 55%, 96%), hsl(208, 25%, 88%));
+    --shadow-card: 0 4px 12px hsla(208, 85%, 35%, 0.15);
+    --shadow-hover: 0 8px 24px hsla(208, 85%, 35%, 0.2);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 208 30% 12%;
+    --foreground: 220 15% 85%;
+
+    --card: 208 25% 15%;
+    --card-foreground: 220 15% 85%;
+
+    --popover: 208 25% 15%;
+    --popover-foreground: 220 15% 85%;
+
+    --primary: 208 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 208 15% 25%;
+    --secondary-foreground: 220 15% 85%;
+
+    --muted: 208 15% 25%;
+    --muted-foreground: 220 10% 65%;
+
+    --accent: 208 25% 20%;
+    --accent-foreground: 220 15% 85%;
+
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 208 15% 25%;
+    --input: 208 15% 25%;
+    --ring: 208 85% 55%;
+    --sidebar-background: 208 25% 12%;
+    --sidebar-foreground: 220 15% 85%;
+    --sidebar-primary: 208 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 208 15% 18%;
+    --sidebar-accent-foreground: 220 15% 85%;
+    --sidebar-border: 208 15% 25%;
+    --sidebar-ring: 208 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
